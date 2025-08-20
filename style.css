@@ -1,0 +1,252 @@
+nav{
+    margin-left: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    width: 130px;
+}
+nav li{
+    display: inline;
+    margin-right: 35px;
+}
+li a{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+nav a:hover{
+    color: orange;
+    text-decoration: underline;
+}
+#home{
+    margin-left: 150px;
+    margin: 260px 0px 0px 150px;
+    position: relative;
+    height: 60vh;
+}
+.home-contents h1{
+    font-family: "Pacifico", cursive;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 16px;
+   
+}
+.home-contents{
+width: 28%;
+}
+.home-contents a{
+    background-color: black;
+    border-radius: 20px;
+    color: rgb(255, 232, 189);
+    text-decoration: none;
+    padding: 9px;
+}
+.home-images{
+    width: 60%;
+    height: 67vh;
+    position: absolute;
+    right: 0;
+    top: -100px;
+    margin-top: -100px;
+}
+#i2{
+    margin-left: -60px;
+}
+.images{
+    position: absolute;
+    height: 100%;
+    left: 0;
+    top: 0;
+    transition: left 2s, top 1s;
+
+}
+.home-images:hover #i1{
+    left: -55px;
+}
+.home-images:hover #i2{
+    top: -55px;
+}
+#about{
+    margin-left: 100px;
+}
+.mainhead{
+text-align: center;
+}
+.subhead{
+    text-align: center;
+    color: rgb(255, 187, 0);
+}
+
+.about-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 160px;
+}
+.aboutimage img{
+width: 80%;
+margin-top: 60px;
+margin-left: 100px;
+
+}
+.aboutcontent p{
+    margin-top: 130px;
+    width: 80%;
+    font-size: larger;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    
+}
+.aboutcontent ul{
+    margin-top: 42px;
+    font-size: large;
+}
+.aboutcontent li{
+    margin: 20px;
+}
+.home-contents p{
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+.skill-container{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+#skill h1{
+    margin-top: 160px;
+}
+.contact-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    
+}
+.contact-container i{
+    font-size: 30px;
+}
+.icons{
+    padding: 20px;
+  
+   
+}
+.icons i{
+    color: black;
+}
+ .icons:hover {
+    background-image:linear-gradient(rgb(0, 0, 0),rgb(255, 255, 255));
+    border-radius: 50px;
+  animation: rotate 6s;
+
+
+}
+@keyframes rotate{
+0%{
+transform: rotate(0deg);
+}
+25%{
+transform: rotate(30deg);
+}
+50%{
+transform: rotate(-30deg);
+}
+100%{
+transform: rotate(30deg);
+}
+}
+
+
+
+.aboutimage:hover img{
+    left: 60px;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-top: 30px;
+}
+.skill-container{
+    margin-left: 190px;
+    margin-top: 150px;
+    gap: 90px;
+}
+.basebar{
+    background-color: black;
+    height: 0.5rem;
+    width: 100%;
+    border-radius: 15px;
+    position: absolute;
+    top: 30px;
+}
+.topbar{
+    background-color: orange;
+    width: 89%;
+    position: absolute;
+}
+.skillimage img{
+    margin-left: 30px;
+    margin-top: -130px;
+}
+.cssbar{
+     background-color: orange;
+    width: 79%;
+    position: absolute;
+}
+.jsbar{
+     background-color: orange;
+    width: 83%;
+    position: absolute;
+}
+.reactbar{
+     background-color: orange;
+    width: 74%;
+    position: absolute;
+}
+.chart:hover .bars{
+    transform: scale(1.2);
+}
+.bars{
+    transition: transform 1s;
+    margin-left: 70px;
+}
+.icons:hover i{
+    color: white;
+}
+footer p{
+text-align: center;
+margin-top: 50px;
+font-weight: 600px;
+}
+footer div{
+    float: right;
+    margin-right: 70px;
+    border: 2px solid white;
+    border-radius: 100px;
+    margin-top: -160px;
+}
+footer div i{
+    font-size: 40px;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width:20px;
+}
+::-webkit-scrollbar-track{
+    background-color: white;
+}
+::-webkit-scrollbar-thumb{
+   background-color: rgba(255, 166, 0, 0.596);
+    border-radius: 20px;
+  
+}
+
+
+    
+   
+
+
+
+
+
+
